@@ -132,8 +132,9 @@ final class ItemActionTests: XCTestCase {
     /// Goes through the real provider stack so a wrapper that drops the action is caught.
     func testFactoryStackDeliversActionToAppProvider() throws {
         let provider = ProviderFactory().createProvider(stdinContent: "")
-        // The shortcut layer sits on top and must pass the action through
-        let shortcuts = try XCTUnwrap(provider as? SearchShortcutProvider)
+        // The calculator and shortcut layers sit on top and must pass the action through
+        let calculator = try XCTUnwrap(provider as? CalculatorProvider)
+        let shortcuts = try XCTUnwrap(calculator.wrapped as? SearchShortcutProvider)
         let composite = try XCTUnwrap(shortcuts.wrapped as? CompositeListProvider)
         let apps = try XCTUnwrap(composite.providers.first { $0 is AppListProvider } as? AppListProvider)
         apps.fileActions = makeFileActions()

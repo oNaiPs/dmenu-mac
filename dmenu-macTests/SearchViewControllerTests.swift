@@ -80,9 +80,10 @@ final class SearchViewControllerTests: XCTestCase {
         let factory = ProviderFactory()
         let provider = factory.createProvider(stdinContent: "")
 
-        guard let shortcuts = provider as? SearchShortcutProvider,
+        guard let calculator = provider as? CalculatorProvider,
+              let shortcuts = calculator.wrapped as? SearchShortcutProvider,
               let composite = shortcuts.wrapped as? CompositeListProvider else {
-            return XCTFail("Should create CompositeListProvider wrapped in shortcuts when stdin is empty")
+            return XCTFail("Should create CompositeListProvider wrapped in shortcuts and calculator")
         }
         XCTAssertEqual(composite.providers.count, 2)
         XCTAssertTrue(composite.providers[0] is AppListProvider)

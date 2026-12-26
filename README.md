@@ -109,11 +109,17 @@ Edit them in Settings → Shortcuts. Each shortcut has a keyword, a name, a temp
 
 Keywords are case-insensitive. If a keyword is also a program listed from your `$PATH`, its shortcut is listed after the other matches. **Shift Enter** always runs what you typed, even when a shortcut matches. Shortcuts are off when a list is piped in.
 
+## Calculations
+
+End your input with `=` to calculate: `3 + 4 =` puts **7** at the top of the list. **Enter** copies the result to the clipboard, and **Tab** puts it in the input field so you can continue. **→** still moves to the next result.
+
+It supports `+`, `-`, `*`, `/`, parentheses, and decimals with a point (`1.5`). Turn it off in Settings → General. Calculations are off when a list is piped in.
+
 ## Settings
 
 Open Settings with **⌘ ,** while the launcher is up, or from the menu bar icon.
 
-- **General**: the global hotkey, **Launch at login**, and the terminal setup described above.
+- **General**: the global hotkey, **Launch at login**, calculations, and the terminal setup described above.
 - **Aliases**: short keywords for items in the list (see above).
 - **Shortcuts**: the search keywords described above. **Restore Defaults** brings back the built-in set.
 - **Appearance**: bar position (top or bottom of the screen), which screen it appears on (the one with the active window, the one with the mouse pointer, or the primary screen; the bar spans the full width, below the menu bar and above a bottom Dock), opacity, **Show icons** (app and System Settings icons next to their names, off by default), colors for the text, selection, and background, and the font and its size. **Reset to Defaults** undoes it all.
