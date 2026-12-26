@@ -200,7 +200,12 @@ class SearchViewController: NSViewController, NSTextFieldDelegate, NSWindowDeleg
             commandSelector == #selector(moveRight(_:)) ||
             commandSelector == #selector(insertTab(_:))
 
-        if (movingLeft || movingRight) && resultsText.list.isEmpty {
+        if commandSelector == #selector(insertTab(_:)),
+           let calculation = resultsText.selectedItem()?.data as? Calculation {
+            let typedRange = NSRange(location: 0, length: (textView.string as NSString).length)
+            textView.insertText(calculation.result, replacementRange: typedRange)
+            return true
+        } else if (movingLeft || movingRight) && resultsText.list.isEmpty {
             return true
         } else if movingLeft {
             resultsText.selectedIndex = resultsText.selectedIndex == 0 ?

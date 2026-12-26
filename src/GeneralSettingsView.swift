@@ -22,12 +22,18 @@ import LaunchAtLogin
 
 struct GeneralSettingsView: View {
     @StateObject private var commands = CommandSettingsModel()
+    @AppStorage(CalculatorSettings.enabledKey)
+    private var calculatorEnabled = CalculatorSettings.enabledByDefault
 
     var body: some View {
         Form {
             Section {
                 KeyboardShortcuts.Recorder("Global shortcut", name: .activateSearch)
                 LaunchAtLogin.Toggle("Launch at login")
+            }
+
+            Section {
+                Toggle("Calculate when input ends with =", isOn: $calculatorEnabled)
             }
 
             Section {

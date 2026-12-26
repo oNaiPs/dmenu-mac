@@ -54,9 +54,13 @@
 		7F16C0DE2F10000000000006 /* CommandListProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F16C0DE2F10000000000106 /* CommandListProviderTests.swift */; };
 		7F16C0DE2F10000000000007 /* CompositeListProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F16C0DE2F10000000000107 /* CompositeListProviderTests.swift */; };
 		5EA2C0DE2F10000000000000 /* SearchShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000100 /* SearchShortcuts.swift */; };
+		5EA2C0DE2F10000000000004 /* Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000104 /* Calculator.swift */; };
 		5EA2C0DE2F10000000000001 /* SearchShortcutProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000101 /* SearchShortcutProvider.swift */; };
+		5EA2C0DE2F10000000000005 /* CalculatorProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000105 /* CalculatorProvider.swift */; };
+		5EA2C0DE2F10000000000007 /* CalculatorSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000107 /* CalculatorSettings.swift */; };
 		5EA2C0DE2F10000000000002 /* SearchShortcutsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000102 /* SearchShortcutsSettingsView.swift */; };
 		5EA2C0DE2F10000000000003 /* SearchShortcutsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000103 /* SearchShortcutsTests.swift */; };
+		5EA2C0DE2F10000000000006 /* CalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA2C0DE2F10000000000106 /* CalculatorTests.swift */; };
 		7F16C0DE2F10000000000009 /* CommandSettingsModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F16C0DE2F10000000000109 /* CommandSettingsModelTests.swift */; };
 		A11A5E500000000000000001 /* Aliases.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11A5E500000000000000101 /* Aliases.swift */; };
 		A11A5E500000000000000002 /* AliasSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11A5E500000000000000102 /* AliasSettingsModel.swift */; };
@@ -142,9 +146,13 @@
 		7F16C0DE2F10000000000106 /* CommandListProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommandListProviderTests.swift; path = "dmenu-macTests/CommandListProviderTests.swift"; sourceTree = "<group>"; };
 		7F16C0DE2F10000000000107 /* CompositeListProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompositeListProviderTests.swift; path = "dmenu-macTests/CompositeListProviderTests.swift"; sourceTree = "<group>"; };
 		5EA2C0DE2F10000000000100 /* SearchShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchShortcuts.swift; path = src/SearchShortcuts.swift; sourceTree = "<group>"; };
+		5EA2C0DE2F10000000000104 /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Calculator.swift; path = src/Calculator.swift; sourceTree = "<group>"; };
 		5EA2C0DE2F10000000000101 /* SearchShortcutProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchShortcutProvider.swift; path = src/SearchShortcutProvider.swift; sourceTree = "<group>"; };
+		5EA2C0DE2F10000000000105 /* CalculatorProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorProvider.swift; path = src/CalculatorProvider.swift; sourceTree = "<group>"; };
+		5EA2C0DE2F10000000000107 /* CalculatorSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorSettings.swift; path = src/CalculatorSettings.swift; sourceTree = "<group>"; };
 		5EA2C0DE2F10000000000102 /* SearchShortcutsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchShortcutsSettingsView.swift; path = src/SearchShortcutsSettingsView.swift; sourceTree = "<group>"; };
 		5EA2C0DE2F10000000000103 /* SearchShortcutsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchShortcutsTests.swift; path = "dmenu-macTests/SearchShortcutsTests.swift"; sourceTree = "<group>"; };
+		5EA2C0DE2F10000000000106 /* CalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorTests.swift; path = "dmenu-macTests/CalculatorTests.swift"; sourceTree = "<group>"; };
 		7F16C0DE2F10000000000109 /* CommandSettingsModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommandSettingsModelTests.swift; path = "dmenu-macTests/CommandSettingsModelTests.swift"; sourceTree = "<group>"; };
 		A11A5E500000000000000101 /* Aliases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Aliases.swift; path = src/Aliases.swift; sourceTree = "<group>"; };
 		A11A5E500000000000000102 /* AliasSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AliasSettingsModel.swift; path = src/AliasSettingsModel.swift; sourceTree = "<group>"; };
@@ -216,6 +224,7 @@
 				7FA11C0E2F20000000000102 /* ItemActionTests.swift */,
 				7F16C0DE2F10000000000109 /* CommandSettingsModelTests.swift */,
 				5EA2C0DE2F10000000000103 /* SearchShortcutsTests.swift */,
+				5EA2C0DE2F10000000000106 /* CalculatorTests.swift */,
 				A11A5E500000000000000104 /* AliasSearchServiceTests.swift */,
 				A11A5E500000000000000105 /* AliasSettingsModelTests.swift */,
 				0B0A4D1E0000000000000104 /* OnboardingTests.swift */,
@@ -285,7 +294,10 @@
 				7F16C0DE2F10000000000108 /* CommandSettingsModel.swift */,
 				5EA2C0DE2F10000000000102 /* SearchShortcutsSettingsView.swift */,
 				5EA2C0DE2F10000000000101 /* SearchShortcutProvider.swift */,
+				5EA2C0DE2F10000000000105 /* CalculatorProvider.swift */,
+				5EA2C0DE2F10000000000107 /* CalculatorSettings.swift */,
 				5EA2C0DE2F10000000000100 /* SearchShortcuts.swift */,
+				5EA2C0DE2F10000000000104 /* Calculator.swift */,
 				A11A5E500000000000000101 /* Aliases.swift */,
 				A11A5E500000000000000102 /* AliasSettingsModel.swift */,
 				A11A5E500000000000000103 /* AliasSettingsView.swift */,
@@ -484,7 +496,10 @@
 				7F16C0DE2F10000000000008 /* CommandSettingsModel.swift in Sources */,
 				5EA2C0DE2F10000000000002 /* SearchShortcutsSettingsView.swift in Sources */,
 				5EA2C0DE2F10000000000001 /* SearchShortcutProvider.swift in Sources */,
+				5EA2C0DE2F10000000000005 /* CalculatorProvider.swift in Sources */,
+				5EA2C0DE2F10000000000007 /* CalculatorSettings.swift in Sources */,
 				5EA2C0DE2F10000000000000 /* SearchShortcuts.swift in Sources */,
+				5EA2C0DE2F10000000000004 /* Calculator.swift in Sources */,
 				A11A5E500000000000000001 /* Aliases.swift in Sources */,
 				A11A5E500000000000000002 /* AliasSettingsModel.swift in Sources */,
 				A11A5E500000000000000003 /* AliasSettingsView.swift in Sources */,
@@ -520,6 +535,7 @@
 				7FA11C0E2F20000000000002 /* ItemActionTests.swift in Sources */,
 				7F16C0DE2F10000000000009 /* CommandSettingsModelTests.swift in Sources */,
 				5EA2C0DE2F10000000000003 /* SearchShortcutsTests.swift in Sources */,
+				5EA2C0DE2F10000000000006 /* CalculatorTests.swift in Sources */,
 				A11A5E500000000000000004 /* AliasSearchServiceTests.swift in Sources */,
 				A11A5E500000000000000005 /* AliasSettingsModelTests.swift in Sources */,
 				0B0A4D1E0000000000000004 /* OnboardingTests.swift in Sources */,
